@@ -24,7 +24,6 @@ DEFAULT_CONFIG = {
     "role_project_leadership": 1585696819877511249,
     "cooldown_hours": 24,
     "blacklist": [],
-    "telegram_token": "9205260592:AAHZDaa_lSWCkfI0QkKGSpqvROgBbd0q_P8"
 }
 
 config = DEFAULT_CONFIG.copy()
